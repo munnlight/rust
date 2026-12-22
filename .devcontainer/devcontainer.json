@@ -1,0 +1,19 @@
+{
+  "name": "Rust & Axum Codespace",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/rust:1": {
+      "version": "latest",
+      "profile": "default"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        // "rust-lang.rust-analyzer",
+        // "tamasfe.even-better-toml"
+      ]
+    }
+  },
+  "forwardPorts": [3000]
+}
