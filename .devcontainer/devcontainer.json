@@ -1,6 +1,6 @@
 {
   "name": "Rust & Axum Codespace",
-  "image": "https://microsoft.com",
+  "image": "microsoft.com",
   "features": {
     "ghcr.io/devcontainers/features/rust:1": {
       "version": "latest",
@@ -10,8 +10,8 @@
   "customizations": {
     "vscode": {
       "extensions": [
-        // "rust-lang.rust-analyzer",
-        // "tamasfe.even-better-toml"
+        "rust-lang.rust-analyzer",
+        "tamasfe.even-better-toml"
       ]
     }
   },
